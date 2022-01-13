@@ -46,14 +46,16 @@ The minimum weight of the machine should be 5 kgs, the cost of the machine shoul
 ### Table 2.4 : Functions Identified 
 |sl no| Functions|
 |-----|----------|
-|1|The machine should hold the object ||
-|2|The machine should move | |
-|3| The machine should lift the object|
-|4| The machine should carry the object|
-|5| The machine should displace the object|
-|6| The machine should stack the object |
-|7| The machine should rotate |
-|8| The machine should indicate the process|
+|1| Holding||
+|2| Movement | |
+|3| Lifting|
+|4| carrying|
+|5| Displacing|
+|6| Stacking |
+|7| Accepts user input|
+|8| Rotation|
+|9| Loading |
+|10| unloading |
 ## Problem definition 1.3 
 Design a model which should be automatic, should run both on battery and electricity, can be of domestic use and should be user-friendly and portable
 The minimum weight of the machine should be 5 kgs, the cost of the machine should be below Rs 5000/- . The size/dimensions should be 3ftX3ftX3ft and time consumed to transfer load should be less than 2 minutes .The machine should notify when task is completed and should sense objects. The machine should load and unload the object.
