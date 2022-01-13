@@ -10,8 +10,7 @@
 
 ## 4.2 PUGH Chart.
 
-Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
-|-----------------|-------|--------|--------|--------|--------|
+| Objectives |Weights |Design 1|Design 2|Design 3|Design 4|
 |Time efficiency|	9|	++  |   + |	datum|  -  |
 |Automatic|	8|	 +                   |      -             |	datum |         +             |
 |User friendly|		7|  -                    |	+	|datum|	-|
@@ -21,3 +20,30 @@ Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |Score(+)|	34	||	|		0||
 |Score (-)|		||	|		0||
 |Total	|41	||	|	0|	|
+
+## 4.3 justification for the score given
+|design no.| objective | score allocated |  justification for the score |
+|1| time efficiency|18||
+||automatic|8||
+||user friendly|-7||
+||standard parts |12||
+||cost|6||
+||aesthetic|4||
+|2| time efficiency |   9||
+||automatic|  -8||
+||user friendly|  7|
+||use of standard parts |  -6||
+||cost |0||
+||aesthetic |-4||
+|3| time efficiency |0||
+||automatic|0||
+||user friendly|0||
+||use of standard parts |0||
+||cost |0||
+||aesthetic|0||
+|4| time efficiency |-9||
+||automatic|8||
+||user friendly|-7||
+||use of standard parts |6||
+||cost |-6||
+||aesthetic |-4||
