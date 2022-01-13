@@ -50,6 +50,8 @@
 
  ## 4.4 functional clustering
 
+{{![vishal](https://user-images.githubusercontent.com/96572192/149382347-69d8a74b-f577-4486-9b4f-3aa90324facb.jpeg)|.}}
+
 
 4.5subsystem list 
 |sl no | subsystem |
