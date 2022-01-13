@@ -16,7 +16,7 @@
 |User friendly  |	7|  -       |	+    |datum   |	      -|
 | standard parts	|6|	++                       |	-                        	|	datum    |     +               |
 |Cost|6	|	+                      |	0                        	|	datum|          -              |
-|Aesthetic |        4      |     +         |  - |   datum |  -  |      |
+|Aesthetic |        4      |     +         |  - |   datum |  -  |      
 |Score(+)|	34	||	|		0||
 |Score (-)|		||	|		0||
 |Total	|41	||	|	0|	|
