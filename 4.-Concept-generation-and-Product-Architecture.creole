@@ -11,7 +11,7 @@
 
 
 | Objectives    |Weights |Design   1|Design 2|Design 3|Design 4|
-|Time efficiency|	9|	++  |   +    |	datum |  -     |
+|Time efficiency|	8|	++  |   +    |	datum |  -     |
 |Automatic      |	8|+         |      -  |	datum |    +    |
 |User friendly  |	7|  -       |	+    |datum   |	      -|
 | standard parts	|6|	++                       |	-                        	|	datum    |     +               |
@@ -23,8 +23,8 @@
 
 ## 4.3 justification for the score given
 |design no.| objective | score allocated |  justification for the score |
-|1| time efficiency|18||
-||automatic|8||
+|1| time efficiency|18|consumes less time |
+||automatic|8|the model is completely automatic|
 ||user friendly|-7||
 ||standard parts |12||
 ||cost|6||
