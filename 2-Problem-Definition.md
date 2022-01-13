@@ -57,7 +57,7 @@ The minimum weight of the machine should be 5 kgs, the cost of the machine shoul
 |10| unloading |
 ## Problem definition 1.3 
 Design a model which should be automatic, should run both on battery and electricity, can be of domestic use and should be user-friendly and portable
-The minimum weight of the machine should be 5 kgs, the cost of the machine should be below Rs 5000/- . The size/dimensions should be 3ftX3ftX3ft and time consumed to transfer load should be less than 2 minutes .The machine should notify when task is completed and should sense objects. The machine should load and unload the object.
+The minimum weight of the machine should be 5 kgs, the cost of the machine should be below Rs 5000/- . The size/dimensions should be 3ftX3ftX3ft and time consumed to transfer load should be less than 2 minutes .The machine should notify when task is completed and should sense objects. The machine should load and unload the object. 
 															
 																			
 
