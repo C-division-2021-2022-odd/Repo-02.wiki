@@ -13,7 +13,7 @@
 | Objectives    |Weights |Design   1|Design 2|Design 3|Design 4|
 |Time efficiency|	8|	+  |   +    |	datum |  -     |
 |Automatic      |	8|+         |      -  |	datum |    +    |
-|User friendly  |	7|  -       |	+    |datum   |	      -|
+|User friendly  |	8|  -       |	+    |datum   |	      -|
 | standard parts	|6|	++                       |	-                        	|	datum    |     +               |
 |Cost|6	|	+                      |	0                        	|	datum|          -              |
 |Aesthetic |        4      |     +         |  - |   datum |  -  |      
