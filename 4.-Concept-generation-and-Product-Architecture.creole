@@ -1,6 +1,5 @@
 ## 4.1 Assign weights to the objectives.
 |sl no| Objectives |Weights |
-|-----|------------|--------|
 |1| The model should be time efficient |9|
 |2|The model should be automatic |8|
 |3| the model should be user friendly|7|
@@ -11,10 +10,10 @@
 ## 4.2pugh chart
 
 
-| Objectives |Weights |Design 1|Design 2|Design 3|Design 4|
-|Time efficiency|	9|	++  |   + |	datum|  -  |
-|Automatic|	8|	 +                   |      -             |	datum |         +             |
-|User friendly|		7|  -                    |	+	|datum|	-|
+| Objectives    |Weights |Design   1|Design 2|Design 3|Design 4|
+|Time efficiency|	9|	++  |   +    |	datum |  -     |
+|Automatic      |	8|+         |      -  |	datum |    +    |
+|User friendly  |	7|  -       |	+    |datum   |	      -|
 | standard parts	|6|	++                       |	-                        	|	datum    |     +               |
 |Cost|6	|	+                      |	0                        	|	datum|          -              |
 |Aesthetic |        4      |     +         |  - |   datum |  -  |      |
@@ -48,3 +47,33 @@
 ||use of standard parts |6||
 ||cost |-6||
 ||aesthetic |-4||
+
+ ## 4.4 functional clustering
+|loading |accepts user input |lifts object |
+|unloading | accepts user input |places the object|
+|interface | process complete machine on\off | indicates loading and unloading |
+
+subsystem list 
+|sl no | subsystem |
+|1| loading system |
+|2| unloading system |
+|3| interface |
+
+interaction list 
+|loading system |accepts input | holds object | lifts object |
+|spatial        |              |         *     |*             |
+|data           |             *|               |             |
+|material       |              |              *|            *|
+
+
+
+|unloading system |accepts input |place object|
+|spatial          |              |           *|
+|data             |             *|            |
+|material         |                  ||
+
+
+|interface system |process completion |machine on\off| indicate loading \unloading|
+|spatial          |               |                  |                      |
+|data |*|*|*|
+|material||||
