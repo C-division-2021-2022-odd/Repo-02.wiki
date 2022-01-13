@@ -6,7 +6,7 @@ Design 1:
 
 Design 2:
 
-![EE2](https://user-images.githubusercontent.com/96572192/149289831-512e6f9f-21f8-4a2e-95e5-3a2b6646e18e.jpeg)
+![EE2](https://user-images.githubusercontent.com/96572192/149290739-ff45a0fe-f094-490a-b520-a5d1b16e6b59.jpeg)
 
 Design 3:
 
