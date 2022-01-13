@@ -8,7 +8,8 @@
 |5| cost |6|
 |6| aesthetic |4|
 
-## 4.2 PUGH Chart.
+## 4.2pugh chart
+
 
 | Objectives |Weights |Design 1|Design 2|Design 3|Design 4|
 |Time efficiency|	9|	++  |   + |	datum|  -  |
