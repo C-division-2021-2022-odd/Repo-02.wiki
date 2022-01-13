@@ -1,3 +1,28 @@
+ 3.1 ESTABLISHING FUNCTION 
+|serial No| Function from userperspective | Function from designer |
+|---------|-------------------------------|------------------------|
+|1|	Start the machine |	Accepts user input|
+|2|.|display user input|
+|3|.|start the machine|
+|4|.|inputs signal to load the object	accepts the user input|
+|5|.|holds the object| 
+|6|.|lifts the object|
+|7|select settings|select direction|
+|8|.|indicates directions|
+|9|.|selects direction	accepts the response|
+|10|.|display the directions|
+|11|.|select the directions|
+|12|.|accept user input|
+|13|'|indicates the direction|
+|14|.|selects speed|display the speed option|
+|15|.|select speed| 
+|16|.|accept user input|
+|17|.|indicate speed|
+|18|end|turn of the machine|                                                                                                                                                  
+
+
+                                                                                                                                                   
+3.2 MORPHOLOGICAL CHART                                                                                                                                                  
 |serial No| Subfunctions | Means 1 | Means 2 | Means 3 | Means 4 |
 |---------|--------------|---------|---------|---------|---------|
 |    1    |Accept user input|![joystick](https://user-images.githubusercontent.com/96572192/149178586-0b43c861-5335-4463-83dc-b137c1b8b452.jpeg)     JOYSTICK   |![lcd](https://user-images.githubusercontent.com/96572192/149178867-9bc05a44-8dd1-43ad-a729-c1c6dbf1fe3e.jpeg) TOUCH SCREEN|![manual starter](https://user-images.githubusercontent.com/96572192/149182924-9116616e-ed73-426d-9ff2-2f13c6d388d8.jpg) MANUAL STARTER |![microphone](https://user-images.githubusercontent.com/96572192/149178881-ffc4f354-dc12-42cf-b67b-5a55bcccafcb.jpeg)   MICROPHONE |  
@@ -7,4 +32,6 @@
 |    5    | Indicate |![BUZZER](https://user-images.githubusercontent.com/96572192/149191962-a1973d44-a38c-42de-97db-2c321e9c29ce.jpeg)  BUZZER |![LCD SCREEN](https://user-images.githubusercontent.com/96572192/149191985-e783ee73-933e-4d6c-9b24-06f3f681f173.jpeg)  LCD SCREEN |![SPEAKER](https://user-images.githubusercontent.com/96572192/149192024-7c27ae81-79b0-4b8c-b9ba-53368a1d0d35.jpeg)  SPEAKER |![LED](https://user-images.githubusercontent.com/96572192/149192044-564a37e4-cc16-48e3-890d-655b156a3627.jpeg) LED |
 |    6    | Rotation |![BLDC](https://user-images.githubusercontent.com/96572192/149192828-03569fd9-4959-4187-aee1-c5d561e71a12.jpeg)  BLDC MOTOR |![STEEPER MOTOR](https://user-images.githubusercontent.com/96572192/149192847-2d5befb6-61bd-45fb-b0f2-0e8adff09524.jpeg)  STEEPER MOTOR |![DC MOTOR](https://user-images.githubusercontent.com/96572192/149192861-b5fd33f2-6c3e-42e7-9dde-b6f3fe304bfe.jpeg)  DC MOTOR |![SERVO MOTOR](https://user-images.githubusercontent.com/96572192/149192867-3886495e-8881-4eb3-ad1d-38c41d11805d.jpeg)!  SERVO MOTOR |
 
-    
+
+
+
