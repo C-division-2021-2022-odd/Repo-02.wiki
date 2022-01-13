@@ -12,3 +12,7 @@ Design 3:
 
 ![EE3](https://user-images.githubusercontent.com/96572192/149290156-8e08ddde-7c78-4238-98f1-d5edcfccb50b.jpeg)
 
+Design 4:
+
+![EE 3](https://user-images.githubusercontent.com/96572192/149290345-478540cd-91dd-4d6f-8e1c-afaf908261cc.jpeg)
+
