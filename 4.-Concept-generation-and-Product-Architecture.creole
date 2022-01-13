@@ -17,9 +17,9 @@
 | standard parts	|6|	++                       |	-                        	|	datum    |     +               |
 |Cost|6	|	+                      |	0                        	|	datum|          -              |
 |Aesthetic |        4      |     +         |  - |   datum |  -  |      
-|Score(+)|	34	|24|	15|		0||
-|Score (-)|		|-7|	-19|		0||
-|Total	|41	|31|-4	|	0|	|
+|Score(+)|	34	|24|	15|		0|14|
+|Score (-)|		|-7|	-19|		0|-25|
+|Total	|41	|31|-4	|	0|	-11|
 
 ## 4.3 justification for the score given
 |design no.| objective | score allocated |  justification for the score |
