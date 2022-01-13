@@ -26,8 +26,8 @@
 |1| time efficiency|18|consumes less time |
 ||automatic|8|the model is completely automatic|
 ||user friendly|-7||
-||standard parts |12||
-||cost|6||
+||standard parts |12|parts can be easily replaced when gets damaged|
+||cost|6| parts are affordable|
 ||aesthetic|4||
 |2| time efficiency |   9||
 ||automatic|  -8||
