@@ -25,8 +25,7 @@
 |1| The machine should be automatic |
 |2 | The machine runs both on battery and electricity|
 |3 |The machine should user friendly |
-|4 |The machine should be of domestic use |	
-|5| The machine should be portable|
+|4| 
 
  ## Problem Definition 1.1
  Design a model which should be automatic and should run both on battery and electricity, can be of domestic use and should be user-friendly and portable
