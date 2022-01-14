@@ -49,7 +49,7 @@
 ||aesthetic |-4||
 
  ## 4.4 functional clustering
-{{https://ibb.co/9VkJQWL|<a href="https://ibb.co/9VkJQWL"><img src="https://i.ibb.co/1dt3FT5/Screenshot-8.png" alt="Screenshot-8" border="0"></a>}}
+
 
 4.5subsystem list 
 |sl no | subsystem |
