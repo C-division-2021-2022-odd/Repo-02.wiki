@@ -50,6 +50,9 @@
 
  ## 4.4 functional clustering
 
+{{![WhatsApp Image 2022-01-18 at 09 26 38](https://user-images.githubusercontent.com/96572124/149868899-6807e245-e3a2-485a-96b0-af55ebe2c8bd.jpeg)|.}}
+
+
 4.5subsystem list 
 |sl no | subsystem |
 |1| loading system |
