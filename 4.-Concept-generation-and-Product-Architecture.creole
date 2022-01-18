@@ -41,12 +41,12 @@
 ||use of standard parts |0||
 ||cost |0||
 ||aesthetic|0||
-|4| time efficiency |-9||
+|4| time efficiency |-9|conveyer consumes more time to load/unload|
 ||automatic|8||
 ||user friendly|-7||
-||use of standard parts |6||
+||use of standard parts |6|The parts cannot be easily replaced|
 ||cost |-6||
-||aesthetic |-4||
+||aesthetic |-4|It does not look as aesthetic as datum|
  4.4 functional clustering
 
  4.5subsystem list 
