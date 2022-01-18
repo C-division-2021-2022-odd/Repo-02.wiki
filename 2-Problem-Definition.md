@@ -13,11 +13,7 @@
 |10|	Is the machine user friendly ?|	Yes|	YES																						
 |11|	||	|																						
 |12|	Can the machine sense the objects|	Yes	|	|	YES|																				
-|13|																									
-|14|																									
-|15|																									
-|16|																									
-|17|																									
+																									
 
 ### Table 2.2 :Objectives Identified
 |sl no| Objectives |
