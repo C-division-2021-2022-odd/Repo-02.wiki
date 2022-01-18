@@ -14,7 +14,6 @@ Design 3:
 
 Design 4:
 
-![EE 3](https://user-images.githubusercontent.com/96572192/149290778-53d4bea1-0b85-4ac3-a5d9-7e1746f47a6e.jpeg)
-
+![design 1](https://user-images.githubusercontent.com/96572192/149869759-2f27cf0c-8a3a-484b-a903-05b79739197e.jpeg)
 
 
