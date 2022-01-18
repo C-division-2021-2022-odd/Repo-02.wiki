@@ -10,9 +10,8 @@
 |7|	Can this machine be controlled by a mobile?|	No|	YES|																						
 |8|      What will be the time consumed the transfer of a load? |It must consume under 2 minutes|	|   |		YES	|																			
 |9|	What kind of power sources is required?|	It runs both on battery and electricity|	YES|																						
-|10|	Is the machine user friendly ?|	Yes|	YES																						
-|11|	||	|																						
-|12|	Can the machine sense the objects|	Yes	|	|	YES|																				
+|10|	Is the machine user friendly ?|	Yes|	YES																																												
+|11|	Can the machine sense the objects|	Yes	|	|	YES|																				
 																									
 
 ### Table 2.2 :Objectives Identified
