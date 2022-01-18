@@ -1,4 +1,4 @@
-## 4.1 Assign weights to the objectives.
+ 4.1 Assign weights to the objectives.
 |sl no| Objectives |Weights |
 |1| The model should be time efficient |9|
 |2|The model should be automatic |8|
@@ -7,7 +7,7 @@
 |5| cost |6|
 |6| aesthetic |4|
 
- ## 4.2pugh chart
+  4.2 pugh chart
 
 
 | Objectives    |Weights |Design   1|Design 2|Design 3|Design 4|
@@ -21,7 +21,7 @@
 |Score (-)|		|-7|	-19|		0|-25|
 |Total	|41	|31|-4	|	0|	-11|
 
-## 4.3 justification for the score given
+4.3 justification for the score given
 |design no.| objective | score allocated |  justification for the score |
 |1| time efficiency|18|consumes less time |
 ||automatic|8|the model is completely automatic|
@@ -47,16 +47,15 @@
 ||use of standard parts |6||
 ||cost |-6||
 ||aesthetic |-4||
+ 4.4 functional clustering
 
- ## 4.4 functional clustering
-
-## 4.5subsystem list 
+ 4.5subsystem list 
 |sl no | subsystem |
 |1| loading system |
 |2| unloading system |
 |3| interface |
 
-## 4.6interaction list 
+4.6interaction list 
 |loading system |accepts input | holds object | lifts object |
 |spatial        |              |         *     |*             |
 |data           |             *|               |             |
