@@ -28,7 +28,7 @@
 |4| 
 
  ## Problem Definition 1.1
- Design a model which should be automatic and should run both on battery and electricity, can be of domestic use and should be user-friendly and portable
+ Design a model which should be automatic and should run both on battery and electricity, should be user-friendly and portable
 
 ### Table 2.3 : Constraints Identified
 |sl no | Constraints |
@@ -39,7 +39,7 @@
 |4| The time consumed to transfer the load should be less that 2 minutes |
 
 ## Problem definition 1.2
-Design a model which should be automatic, should run both on battery and electricity, can be of domestic use and should be user-friendly and portable
+Design a model which should be automatic, should run both on battery and electricity, should be user-friendly and portable
 The minimum weight of the machine should be 5 kgs, the cost of the machine should be below Rs 5000/- . The size/dimensions should be 3ftX3ftX3ft and time consumed to transfer load should be less than 2 minutes .
 
 ### Table 2.4 : Functions Identified 
@@ -56,8 +56,8 @@ The minimum weight of the machine should be 5 kgs, the cost of the machine shoul
 |9| Loading |
 |10| unloading |
 ## Problem definition 1.3 
-Design a model which should be automatic, should run both on battery and electricity, can be of domestic use and should be user-friendly and portable
-The minimum weight of the machine should be 5 kgs, the cost of the machine should be below Rs 5000/- . The size/dimensions should be 3ftX3ftX3ft and time consumed to transfer load should be less than 2 minutes .The machine should notify when task is completed and should sense objects. The machine should load and unload the object. 
+Design a model which should be automatic, should run both on battery and electricity, should be user-friendly and portable
+The minimum weight of the machine should be 5 kgs, the cost of the machine should be below Rs 5000/- . The size/dimensions should be 3ftX3ftX3ft and time consumed to transfer load should be less than 2 minutes .The machine should sense the presence of object . The machine should lift and place the object.  The machine should load and unload the object. The machine should notify when task is completed.
 															
 																			
 
