@@ -1,0 +1,7 @@
+# TEAM 2
+|sl.no| team member | roll.no| USN|
+|01| Alena |||
+|02|Apoorva hiremath|336|01fe21bme064|
+|03|Mouneshwar |||
+|04| Supreet|||
+
