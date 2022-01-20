@@ -48,7 +48,7 @@
 ||cost |-6||
 ||aesthetic |-4|It does not look as aesthetic as datum|
  4.4 functional clustering
-                {{(https://user-images.githubusercontent.com/96555914/150293957-572d5de5-6bfb-4dd2-a094-a19a9408cd1f.jpeg)|4.4 fuctional clustering}}                                                                                                                                                       
+               
 
 4.5subsystem list 
 |sl no | subsystem |
