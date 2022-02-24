@@ -1,7 +1,9 @@
 DESIGNS 1:
 
-![.](![IMG_20220118_154830__01__01](https://user-images.githubusercontent.com/96572124/150300090-60cc9ad5-4b03-45f1-a56a-033e40fae36b.jpg))
-![IMG_20220118_154830__01__01](https://user-images.githubusercontent.com/96572124/150300090-60cc9ad5-4b03-45f1-a56a-033e40fae36b.jpg)
+![7fbdcab9-82f0-40fd-9467-18eff1011739](https://user-images.githubusercontent.com/96555914/155460724-b166077f-2715-4a6b-a99f-2183d7703524.jpg)
+
+
+
 Design 2:
 
 ![EE 1](https://user-images.githubusercontent.com/96572192/149289489-205a3fe2-d638-4711-8941-d794b1e67642.jpeg)
