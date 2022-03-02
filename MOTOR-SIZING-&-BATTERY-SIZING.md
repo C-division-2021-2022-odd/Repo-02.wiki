@@ -1,6 +1,8 @@
 MOTOR SIZING:(robotic arm)
 
 MASS=300.12g
+ 
+radius=9mm
 
 Force involved is just downward force
 
