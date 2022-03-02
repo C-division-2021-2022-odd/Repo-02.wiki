@@ -1,4 +1,4 @@
-MOTOR SIZING:
+MOTOR SIZING:(robotic arm)
 
 MASS=300.12g
 
