@@ -4,8 +4,7 @@ MASS=300.12g
  
 radius=9mm
 
-Force involved is just downward force
-
+Force involved is just downward force:
  F=mg (g=Accelertaion due to gravity=9.8 m/s^2)
  
  F=300.12g * 9.8 * 10^-3
@@ -13,8 +12,7 @@ Force involved is just downward force
  F= 2.941 N
 
 
-Torque
-
+Torque required:
  T=F*r
 
  T=2.941 * 9 * 0.1
