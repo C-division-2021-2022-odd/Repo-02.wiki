@@ -1,6 +1,6 @@
 DESIGNS 1:
 
-![7fbdcab9-82f0-40fd-9467-18eff1011739](https://user-images.githubusercontent.com/96555914/155460724-b166077f-2715-4a6b-a99f-2183d7703524.jpg)
+![1d2fe173-1890-4ee9-9f36-ef8ca0e7ef9e](https://user-images.githubusercontent.com/96572148/156372729-69bb0b76-3ce2-406c-abd1-054bc9044a7b.jpg)
 
 
 
