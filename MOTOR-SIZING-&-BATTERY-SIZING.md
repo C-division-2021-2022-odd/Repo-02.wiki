@@ -4,7 +4,7 @@ MASS=300.12g
  
 radius=9mm
 
-Force involved is just downward force:
+Force:
  F=mg (g=Accelertaion due to gravity=9.8 m/s^2)
  
  F=300.12g * 9.8 * 10^-3
