@@ -4,9 +4,9 @@ MASS=300.12g
 
 Force involved is just downward force
 
- F=mg (g=Accelertaion due to gravity=9.8 m/s^2
+ F=mg (g=Accelertaion due to gravity=9.8 m/s^2)
  
- F=300.12g*9.8*10^-3
+ F=300.12g * 9.8 * 10^-3
  
  F= 2.941 N
 
